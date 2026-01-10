@@ -4,7 +4,7 @@ This project helps small shop owners manage and track products, update inventory
 
 
 ## 📌 Table of Contents
-  • 🧾 About \n
+  • 🧾 About <br>
   • 🚀 Features \n
   • 🛠️ Built With \n
   • 📋 Installation \n
