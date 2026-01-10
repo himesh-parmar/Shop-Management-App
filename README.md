@@ -4,28 +4,28 @@ This project helps small shop owners manage and track products, update inventory
 
 
 ## 📌 Table of Contents
-  • 🧾 About
-  • 🚀 Features
-  • 🛠️ Built With
-  • 📋 Installation
-  • ▶️ Usage
-  • 🎯 Future Enhancements
-  • 🤝 Contributing
-  • 📄 License
+  • 🧾 About \n
+  • 🚀 Features \n
+  • 🛠️ Built With \n
+  • 📋 Installation \n
+  • ▶️ Usage \n
+  • 🎯 Future Enhancements \n
+  • 🤝 Contributing \n
+  • 📄 License \n
 
 ## 🧾 About
 Shop-Management-App is a desktop GUI application created using Python’s Tkinter framework. It’s designed to help small business owners effectively manage their inventory and streamline day-to-day shop operations without the need for complex systems. 
 
 ## 🚀 Features
-✔️ Add, edit, and delete inventory items
-✔️ Track product quantities
-✔️ Simple user-friendly interface
-✔️ Basic sales recording 
-✔️ Local data storage using Python (no database requirement)
+✔️ Add, edit, and delete inventory items \n
+✔️ Track product quantities \n
+✔️ Simple user-friendly interface \n
+✔️ Basic sales recording \n
+✔️ Local data storage using Python (no database requirement) \n
 
 ## 🛠️ Built With
-Python – Core language
-Tkinter – GUI toolkit
+Python – Core language \n
+Tkinter – GUI toolkit \n
 
 ## 📋 Installation
 1.Clone the repository
@@ -33,36 +33,36 @@ Tkinter – GUI toolkit
 git clone https://github.com/himesh-parmar/Shop-Management-App.git
 cd Shop-Management-App
 ```
-2.Install dependencies
-    •Tkinter is included with standard Python installations
+2.Install dependencies \n
+    •Tkinter is included with standard Python installations \n
 
 3.Run the application
 ```Bash
 python Main2.0.py
 ```
 ## ▶️ Usage
-1.Launch the application.
-2.Use the GUI to:
-    •Add new products with name, price, and stock quantity.
-    •Update or remove existing items.
-    •Record sales and view inventory changes.
+1.Launch the application. \n
+2.Use the GUI to: \n
+    •Add new products with name, price, and stock quantity. \n
+    •Update or remove existing items. \n
+    •Record sales and view inventory changes. \n
 
 
 ## 🎯 Future Enhancements
-You can expand this project by adding:
-✅ Database support (SQLite/MySQL)
-✅ Login & authentication for shop staff
-✅ Sales history reports
-✅ Barcode scanning integration
-✅ Export/Import inventory data (CSV/Excel)
+You can expand this project by adding: \n
+✅ Database support (SQLite/MySQL) \n
+✅ Login & authentication for shop staff \n
+✅ Sales history reports \n
+✅ Barcode scanning integration \n
+✅ Export/Import inventory data (CSV/Excel) \n
 
 ## 🤝 Contributing
-Contributions are welcome! To contribute:
-1.Fork the repository
-2.Create a branch: ```git checkout -b feature/YourFeature```
-3.Commit your changes
-4.Push to your branch
-5.Open a pull request
+Contributions are welcome! To contribute: \n
+1.Fork the repository \n
+2.Create a branch: ```git checkout -b feature/YourFeature``` \n
+3.Commit your changes \n
+4.Push to your branch \n
+5.Open a pull request \n
 > Please follow good commit practices and include clear descriptions of your changes.
 
 ## 📄 License
